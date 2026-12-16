@@ -620,6 +620,7 @@ Love the theme? Take Shades of Purple everywhere you code. I've built matching t
 - [Alacritty](https://github.com/ahmadawais/shades-of-purple-alacritty) — GPU-accelerated terminal emulator
 - [Konsole](https://github.com/ahmadawais/shades-of-purple-konsole) — KDE terminal emulator theme
 - [Cygwin](https://github.com/ahmadawais/Shades-of-Purple-Cygwin) — Windows terminal environment
+- [Zsh](https://github.com/ahmadawais/shades-of-purple-shell) — Powerline prompt, clickable git branch and PR
 <details>
 <summary>Ghostty — Fast, native, feature-rich terminal emulator</summary>
 <br />
